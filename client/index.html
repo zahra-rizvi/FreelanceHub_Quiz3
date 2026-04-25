@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreelanceHub — Find World-Class Talent</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ─── Navbar ─────────────────────────────────────── -->
+<nav class="navbar">
+  <div class="nav-logo">Freelance<span>Hub</span></div>
+  <ul class="nav-links">
+    <li><a href="#" data-page="home" class="active">Home</a></li>
+    <li><a href="#" data-page="services">Services</a></li>
+    <li>
+      <a href="#" data-page="dashboard">
+        Dashboard
+        <span class="nav-badge" id="saved-badge" style="display:none">0</span>
+      </a>
+    </li>
+    <li><a href="#" data-page="add">+ Add Service</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: Home                                      -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-home" class="page active">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-tag">🚀 10,000+ Services Available</div>
+    <h1>Find the <em>perfect</em> freelancer for any job</h1>
+    <p class="hero-sub">Browse top-rated services in design, development, writing, video, and more.</p>
+
+    <div class="hero-search">
+      <input type="text" id="hero-search" placeholder="What service are you looking for?" />
+      <button class="btn btn-primary" id="hero-search-btn">Search</button>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">10K+</div>
+        <div class="stat-label">Services</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">5K+</div>
+        <div class="stat-label">Freelancers</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">50K+</div>
+        <div class="stat-label">Happy Clients</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">4.9★</div>
+        <div class="stat-label">Avg Rating</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Services Preview -->
+  <section class="services-section">
+    <div class="services-header">
+      <h2>✨ Featured Services</h2>
+      <button class="btn btn-outline btn-sm" id="explore-btn">Explore All →</button>
+    </div>
+    <div class="services-grid" id="services-grid">
+      <div class="spinner-wrap"><div class="spinner"></div></div>
+    </div>
+  </section>
+
+  <!-- Drop Zones -->
+  <div class="drop-zones">
+    <div class="drop-zone" data-action="save">
+      <span class="drop-zone-icon">🔖</span>
+      <div class="drop-zone-label">Save for Later</div>
+      <div class="drop-zone-sub">Drag a card here to save it</div>
+    </div>
+    <div class="drop-zone" data-action="hire">
+      <span class="drop-zone-icon">⚡</span>
+      <div class="drop-zone-label">Hire Now</div>
+      <div class="drop-zone-sub">Drag a card here to hire instantly</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: Services Listing                          -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-services" class="page">
+
+  <section class="categories-section">
+    <div class="section-label">Browse by Category</div>
+    <div class="category-pills" id="category-pills"></div>
+  </section>
+
+  <section class="services-section">
+    <div class="services-header">
+      <h2>All Services</h2>
+      <div class="services-controls">
+        <input type="text" id="search-input" placeholder="🔍  Search…" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:0.5rem 0.85rem;font-size:0.85rem;color:var(--text);outline:none;width:180px" />
+        <select id="price-filter" class="filter-select">
+          <option value="all">All Prices</option>
+          <option value="0-50">Under $50</option>
+          <option value="50-150">$50 – $150</option>
+          <option value="150-300">$150 – $300</option>
+          <option value="300-999">$300+</option>
+        </select>
+        <select id="sort-select" class="sort-select">
+          <option value="default">Sort: Default</option>
+          <option value="price-asc">Price: Low → High</option>
+          <option value="price-desc">Price: High → Low</option>
+          <option value="rating">Highest Rated</option>
+          <option value="reviews">Most Reviews</option>
+        </select>
+      </div>
+    </div>
+    <div class="services-grid" id="services-grid-all"></div>
+  </section>
+
+  <!-- Drop Zones (on services page too) -->
+  <div class="drop-zones">
+    <div class="drop-zone" data-action="save">
+      <span class="drop-zone-icon">🔖</span>
+      <div class="drop-zone-label">Save for Later</div>
+      <div class="drop-zone-sub">Drag a service card here</div>
+    </div>
+    <div class="drop-zone" data-action="hire">
+      <span class="drop-zone-icon">⚡</span>
+      <div class="drop-zone-label">Hire Now</div>
+      <div class="drop-zone-sub">Drag a service card here</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: Dashboard                                 -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-dashboard" class="page">
+  <div class="dashboard-page">
+
+    <div class="dashboard-hero">
+      <div class="dash-avatar">👤</div>
+      <div>
+        <div class="dash-name">My Dashboard</div>
+        <div class="dash-sub">Manage your saved and hired services</div>
+      </div>
+    </div>
+
+    <!-- Stats Row -->
+    <div class="dash-stats">
+      <div class="dash-stat-card">
+        <div class="dash-stat-icon">🔖</div>
+        <div>
+          <div class="dash-stat-num" id="dash-saved-count">0</div>
+          <div class="dash-stat-label">Saved Services</div>
+        </div>
+      </div>
+      <div class="dash-stat-card">
+        <div class="dash-stat-icon">⚡</div>
+        <div>
+          <div class="dash-stat-num" id="dash-hired-count">0</div>
+          <div class="dash-stat-label">Hired Services</div>
+        </div>
+      </div>
+      <div class="dash-stat-card">
+        <div class="dash-stat-icon">💰</div>
+        <div>
+          <div class="dash-stat-num" id="dash-spent">$0</div>
+          <div class="dash-stat-label">Total Invested</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Saved List -->
+    <div class="dashboard-section-title">🔖 Saved Services</div>
+    <div class="dash-list" id="saved-list"></div>
+
+    <!-- Hired List -->
+    <div class="dashboard-section-title">⚡ Hired Services</div>
+    <div class="dash-list" id="hired-list"></div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- PAGE: Add Service (Bonus)                       -->
+<!-- ═══════════════════════════════════════════════ -->
+<div id="page-add" class="page">
+  <div class="add-service-page">
+    <div class="form-card">
+      <div class="form-title">➕ Add New Service</div>
+      <form id="add-service-form" novalidate>
+
+        <div class="form-group">
+          <label class="form-label" for="f-title">Service Title *</label>
+          <input class="form-input" id="f-title" type="text" placeholder="e.g. Professional Logo Design" />
+          <div class="form-error" id="err-title"></div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="f-category">Category *</label>
+            <select class="form-select" id="f-category">
+              <option value="">Select category…</option>
+              <option>Design</option>
+              <option>Web Dev</option>
+              <option>Writing</option>
+              <option>Video</option>
+              <option>Audio</option>
+              <option>Data</option>
+              <option>Other</option>
+            </select>
+            <div class="form-error" id="err-category"></div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-emoji">Emoji Icon</label>
+            <input class="form-input" id="f-emoji" type="text" placeholder="🎨 (optional)" maxlength="4" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="f-desc">Description *</label>
+          <textarea class="form-textarea" id="f-desc" placeholder="Describe what you offer in detail…"></textarea>
+          <div class="form-error" id="err-desc"></div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="f-price">Price (USD) *</label>
+            <input class="form-input" id="f-price" type="number" min="1" placeholder="49" />
+            <div class="form-error" id="err-price"></div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-delivery">Delivery Days *</label>
+            <input class="form-input" id="f-delivery" type="number" min="1" placeholder="3" />
+            <div class="form-error" id="err-delivery"></div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="f-seller">Your Name / Username *</label>
+          <input class="form-input" id="f-seller" type="text" placeholder="e.g. CreativeAlex" />
+          <div class="form-error" id="err-seller"></div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="submit-service-btn" style="width:100%;justify-content:center;margin-top:0.5rem">Add Service</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- Modals                                          -->
+<!-- ═══════════════════════════════════════════════ -->
+
+<!-- Detail Modal -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="modal-content"></div>
+</div>
+
+<!-- Confirm Modal -->
+<div class="modal-overlay" id="confirm-overlay">
+  <div class="modal" id="confirm-content"></div>
+</div>
+
+<!-- Toast Container -->
+<div id="toast-container"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
