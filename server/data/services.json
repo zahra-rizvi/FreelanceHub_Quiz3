@@ -1,0 +1,223 @@
+[
+  {
+    "id": 1,
+    "title": "Professional Logo Design",
+    "category": "Design",
+    "description": "I will create a stunning, modern logo for your brand with unlimited revisions. Delivered in all formats (SVG, PNG, PDF). Perfect for startups and established businesses.",
+    "price": 49,
+    "rating": 4.9,
+    "reviews": 312,
+    "seller": "CreativeAlex",
+    "sellerAvatar": "CA",
+    "deliveryDays": 3,
+    "image": "🎨",
+    "tags": [
+      "logo",
+      "branding",
+      "design"
+    ],
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Full-Stack Web Development",
+    "category": "Web Dev",
+    "description": "I will build a complete, responsive web application using React, Node.js, and MongoDB. REST API included. Clean code with documentation.",
+    "price": 299,
+    "rating": 4.8,
+    "reviews": 187,
+    "seller": "DevMaster",
+    "sellerAvatar": "DM",
+    "deliveryDays": 14,
+    "image": "💻",
+    "tags": [
+      "react",
+      "nodejs",
+      "fullstack"
+    ],
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "SEO Content Writing",
+    "category": "Writing",
+    "description": "I will write SEO-optimized blog posts and articles that rank on Google. 1000+ words, keyword-rich, plagiarism-free. Boost your organic traffic.",
+    "price": 35,
+    "rating": 4.7,
+    "reviews": 456,
+    "seller": "WordCraft",
+    "sellerAvatar": "WC",
+    "deliveryDays": 2,
+    "image": "✍️",
+    "tags": [
+      "seo",
+      "writing",
+      "content"
+    ],
+    "featured": false
+  },
+  {
+    "id": 4,
+    "title": "Social Media Video Ads",
+    "category": "Video",
+    "description": "I will create scroll-stopping video ads for Instagram, TikTok, and Facebook. Motion graphics, transitions, music. Perfect for e-commerce brands.",
+    "price": 120,
+    "rating": 4.9,
+    "reviews": 230,
+    "seller": "ViralVid",
+    "sellerAvatar": "VV",
+    "deliveryDays": 5,
+    "image": "🎬",
+    "tags": [
+      "video",
+      "ads",
+      "social media"
+    ],
+    "featured": true
+  },
+  {
+    "id": 5,
+    "title": "Mobile App UI/UX Design",
+    "category": "Design",
+    "description": "I will design a beautiful, user-friendly mobile app in Figma. Includes wireframes, high-fidelity mockups, and prototype. iOS and Android.",
+    "price": 199,
+    "rating": 4.8,
+    "reviews": 145,
+    "seller": "UXPro",
+    "sellerAvatar": "UP",
+    "deliveryDays": 7,
+    "image": "📱",
+    "tags": [
+      "ui",
+      "ux",
+      "figma",
+      "mobile"
+    ],
+    "featured": false
+  },
+  {
+    "id": 6,
+    "title": "Python Data Analysis & Visualization",
+    "category": "Data",
+    "description": "I will perform in-depth data analysis on your dataset using Python, Pandas, and Matplotlib. Includes charts, insights report, and clean script.",
+    "price": 89,
+    "rating": 4.6,
+    "reviews": 98,
+    "seller": "DataNinja",
+    "sellerAvatar": "DN",
+    "deliveryDays": 4,
+    "image": "📊",
+    "tags": [
+      "python",
+      "data",
+      "analytics"
+    ],
+    "featured": false
+  },
+  {
+    "id": 7,
+    "title": "WordPress Website Setup",
+    "category": "Web Dev",
+    "description": "I will set up a fully functional WordPress website with a premium theme, plugins, and speed optimization. Ready to launch in 48 hours.",
+    "price": 79,
+    "rating": 4.7,
+    "reviews": 378,
+    "seller": "WPWizard",
+    "sellerAvatar": "WW",
+    "deliveryDays": 2,
+    "image": "🌐",
+    "tags": [
+      "wordpress",
+      "cms",
+      "website"
+    ],
+    "featured": false
+  },
+  {
+    "id": 8,
+    "title": "Voice Over Recording",
+    "category": "Audio",
+    "description": "I will record a professional voice over for your video, podcast, or ad. Studio quality, natural tone, fast turnaround. Multiple languages available.",
+    "price": 25,
+    "rating": 4.9,
+    "reviews": 520,
+    "seller": "VoiceGold",
+    "sellerAvatar": "VG",
+    "deliveryDays": 1,
+    "image": "🎙️",
+    "tags": [
+      "voiceover",
+      "audio",
+      "podcast"
+    ],
+    "featured": true
+  },
+  {
+    "id": 9,
+    "title": "Shopify Store Development",
+    "category": "Web Dev",
+    "description": "I will build a conversion-optimized Shopify store with custom theme, product setup, payment integration, and speed optimization.",
+    "price": 349,
+    "rating": 4.8,
+    "reviews": 156,
+    "seller": "ShopPro",
+    "sellerAvatar": "SP",
+    "deliveryDays": 10,
+    "image": "🛒",
+    "tags": [
+      "shopify",
+      "ecommerce",
+      "store"
+    ],
+    "featured": false
+  },
+  {
+    "id": 10,
+    "title": "Brand Identity Package",
+    "category": "Design",
+    "description": "Complete brand identity: logo, color palette, typography, business card, letterhead, and brand guidelines PDF. Everything you need to launch.",
+    "price": 249,
+    "rating": 4.9,
+    "reviews": 201,
+    "seller": "BrandForge",
+    "sellerAvatar": "BF",
+    "deliveryDays": 7,
+    "image": "✨",
+    "tags": [
+      "branding",
+      "identity",
+      "design"
+    ],
+    "featured": true
+  },
+  {
+    "id": 11,
+    "title": "Test Service",
+    "category": "Design",
+    "description": "A test description for the service",
+    "price": 99,
+    "rating": 0,
+    "reviews": 0,
+    "seller": "TestUser",
+    "sellerAvatar": "TE",
+    "deliveryDays": 3,
+    "image": "🔧",
+    "tags": [],
+    "featured": false
+  },
+  {
+    "id": 12,
+    "title": "Test Service",
+    "category": "Design",
+    "description": "A test description for the bonus endpoint",
+    "price": 99,
+    "rating": 0,
+    "reviews": 0,
+    "seller": "TestUser",
+    "sellerAvatar": "TE",
+    "deliveryDays": 3,
+    "image": "🔧",
+    "tags": [],
+    "featured": false
+  }
+]
